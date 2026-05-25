@@ -2,6 +2,10 @@
 
 Projeto de análise e segmentação de clientes utilizando a metodologia **RFM (Recency, Frequency, Monetary)** combinada com o algoritmo **K-Means**. O objetivo é identificar grupos de clientes com comportamentos de compra semelhantes para apoiar estratégias de marketing, retenção e relacionamento.
 
+<div align="center">
+  <img src="./assets/Clustering.png" alt="Dashboard principal com visão consolidada dos projetos" width="900" />
+</div>
+
 ## Sobre o projeto
 
 Este projeto parte de uma base transacional de vendas contendo informações de pedidos, produtos, quantidade, preço unitário, clientes e país. A partir desses dados, foi realizado o tratamento da base e a construção de variáveis para análise de comportamento de compra.
