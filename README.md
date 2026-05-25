@@ -1,0 +1,1 @@
+# segmenta-o-de-clientes-com-RFM-e-K-Means
